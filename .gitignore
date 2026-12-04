@@ -1,0 +1,10 @@
+*.exe
+*.test
+*.out
+coverage.*
+.env
+.env.local
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
